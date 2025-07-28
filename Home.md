@@ -25,6 +25,8 @@ Este espacio reúne contenidos clave sobre la evaluación, tratamiento y abordaj
 - [Test del desarrollo psicomotor](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Test-del-desarrollo-psicomotor)
 
 ### 3.  Evaluación clínica
+- [[Test de Alberta (AIMS)]]
+- [[Test de desarrollo psicomotor]] 
 - [Valoración del tono y la postura](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Valoración-tono-y-postura)
 
 ### 4.  Intervención terapéutica
