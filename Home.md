@@ -14,30 +14,31 @@ Este espacio reúne contenidos clave sobre la evaluación, tratamiento y abordaj
 
 ## 📁 Contenido principal
 
-### 1.  Fundamentos
-- [¿Qué es la fisioterapia pediátrica?](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/¿Qué-es-la-fisioterapia-pediátrica?)
-- [Objetivos y ámbitos de intervención](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Objetivos-y-ámbitos-de-intervención)
-- [Rol del fisioterapeuta pediátrico](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Rol-del-fisioterapeuta-pediátrico)
+###  1. Fundamentos
+- [[¿Qué es la fisioterapia pediátrica?]]
+- [[Objetivos y ámbitos de intervención]]
+- [[Rol del fisioterapeuta pediátrico]]
 
-### 2.  Etapas del desarrollo
-- [Hitos del desarrollo motor](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Hitos-del-desarrollo-motor)
-- [Test de Alberta (AIMS)](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Test-de-Alberta)
-- [Test del desarrollo psicomotor](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Test-del-desarrollo-psicomotor)
+###  2. Etapas del desarrollo
+- [[Desarrollo motor normal por edades]]
+- [[Reflejos primitivos y posturales]]
+- [[Hitos del desarrollo motor]]
 
-### 3.  Evaluación clínica
+###  3. Evaluación clínica
 - [[Test de Alberta (AIMS)]]
-- [[Test de desarrollo psicomotor]] 
-- [Valoración del tono y la postura](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Valoración-tono-y-postura)
+- [[Test de desarrollo psicomotor]]
+- [[Valoración del tono y postura]]
 
-### 4.  Intervención terapéutica
-- [Terapia manual pediátrica](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Terapia-manual-pediátrica)
-- [Fisioterapia respiratoria en niños](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Fisioterapia-respiratoria-en-niños)
-- [Ejercicio terapéutico adaptado](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Ejercicio-terapéutico-adaptado)
+### 4. Intervención terapéutica
+- [[Terapia manual pediátrica]]
+- [[Fisioterapia respiratoria en niños]]
+- [[Ejercicio terapéutico adaptado]]
 
-### 5.  Patologías comunes
-- [Parálisis cerebral infantil](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Parálisis-cerebral-infantil)
-- [Síndrome de Down](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Síndrome-de-Down)
-- [Distrofia muscular de Duchenne](https://github.com/agguineme/Fisioterapia-pediatrica/wiki/Distrofia-muscular-de-Duchenne)
+### 5. Patologías comunes
+- [[Parálisis cerebral infantil (PCI)]]
+- [[Síndrome de Down]]
+- [[Distrofia muscular de Duchenne]]
+
 
 ---
 
