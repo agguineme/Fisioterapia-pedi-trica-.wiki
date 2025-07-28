@@ -1,4 +1,4 @@
-Welcome to the Fisioterapia pediátrica- wiki!
+
 
 #  Wiki de Fisioterapia Pediátrica
 
