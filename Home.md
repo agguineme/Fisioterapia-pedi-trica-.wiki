@@ -1,8 +1,3 @@
-<div align="center">
-![Banner de fisioterapia pediátrica](https://thumbs.dreamstime.com/b/recreational-therapy-kid-special-need-type-to-help-physician-parent-making-effort-increase-childrens-independence-178104503.jpg)
-</div>
-
-
 
 #  Wiki de Fisioterapia Pediátrica
 
