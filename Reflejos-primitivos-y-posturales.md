@@ -4,12 +4,12 @@ La evaluación en fisioterapia pediátrica permite identificar alteraciones en e
 
 ## Componentes de la evaluación
 
-### 🧠 Desarrollo psicomotor
+###  Desarrollo psicomotor
 - Observación de hitos motores por edad
 - Evaluación del juego y la interacción social
 - Identificación de retrasos o alteraciones del desarrollo
 
-### 🏃 Pruebas funcionales comunes
+###  Pruebas funcionales comunes
 
 #### Alberta Infant Motor Scale (AIMS)
 - Evalúa el desarrollo motor grueso en bebés de 0 a 18 meses.
@@ -22,13 +22,13 @@ La evaluación en fisioterapia pediátrica permite identificar alteraciones en e
 - Tono muscular: escala de Ashworth modificada
 - Reflejos posturales y respuestas automáticas
 
-### 👀 Observación clínica
+###  Observación clínica
 - Postura estática y dinámica
 - Marcha (si aplica)
 - Control de tronco y cabeza
 - Manipulación de objetos
 
-### 🧩 Evaluación del entorno
+###  Evaluación del entorno
 - Espacio donde se desenvuelve (hogar, escuela)
 - Relación con cuidadores y motivación
 
