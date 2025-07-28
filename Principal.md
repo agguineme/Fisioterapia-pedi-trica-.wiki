@@ -8,7 +8,7 @@
 
 Este espacio reúne contenidos clave sobre la evaluación, tratamiento y abordaje integral de niñ@s en el ámbito fisioterapéutico. Hemos dividido la información en secciones claras para facilitar tu comprensión y aprendizaje.
 
-📌 **Nuestro objetivo:** Aprender junt@s, construir conocimiento y visibilizar el rol esencial de la fisioterapia en la infancia.
+ **Nuestro objetivo:** Aprender junt@s, construir conocimiento y visibilizar el rol esencial de la fisioterapia en la infancia.
 
 ---
 
