@@ -1,6 +1,6 @@
 Welcome to the Fisioterapia pediátrica- wiki!
 
-# 🧒 Wiki de Fisioterapia Pediátrica
+#  Wiki de Fisioterapia Pediátrica
 
 Bienvenid@ a esta plataforma de aprendizaje colaborativo sobre **fisioterapia en población infantil**. Aquí encontrarás contenidos organizados por áreas clave de evaluación, tratamiento y desarrollo en fisioterapia pediátrica.
 
